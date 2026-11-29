@@ -1,8 +1,22 @@
 {
- "updated": "2026-11-18T17:58+09:00",
+ "updated": "2026-11-29T17:58+09:00",
  "source": "정책브리핑 보도자료 (korea.kr)",
  "note": "행복청=행정중심복합도시건설청 보도자료 전부, 세종=다른 부처의 세종 관련 자료, 정책=전국 부동산 제도·통계. 최근 60일. 예약 작업 「세종 보도자료 수집」이 하루 두 번 갱신",
  "items": [
+  {
+   "date": "2026-11-25",
+   "cat": "행복청",
+   "org": "행정중심복합도시건설청",
+   "title": "국민이 그리는 세종 국가상징구역, 짧은 영상(숏폼)에 담다",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790831"
+  },
+  {
+   "date": "2026-11-25",
+   "cat": "행복청",
+   "org": "행정중심복합도시건설청",
+   "title": "인사발령(3급 승진)",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790832"
+  },
   {
    "date": "2026-11-17",
    "cat": "행복청",
@@ -233,13 +247,6 @@
    "org": "행정중심복합도시건설청",
    "title": "행복청 MZ공무원, 건설 안전·품질 개선에 앞장서",
    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156784341"
-  },
-  {
-   "date": "2026-09-21",
-   "cat": "행복청",
-   "org": "행정중심복합도시건설청",
-   "title": "국민이 꿈꾸는 국가상징구역 숏폼 영상으로 표현해 주세요",
-   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156782603"
   }
  ]
 }
