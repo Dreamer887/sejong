@@ -1,8 +1,50 @@
 {
- "updated": "2026-11-29T17:58+09:00",
+ "updated": "2026-11-30T08:53+09:00",
  "source": "정책브리핑 보도자료 (korea.kr)",
  "note": "행복청=행정중심복합도시건설청 보도자료 전부, 세종=다른 부처의 세종 관련 자료, 정책=전국 부동산 제도·통계. 최근 60일. 예약 작업 「세종 보도자료 수집」이 하루 두 번 갱신",
  "items": [
+  {
+   "date": "2026-11-30",
+   "cat": "정책",
+   "org": "국토교통부",
+   "title": "'26년 10월 주택통계",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791325"
+  },
+  {
+   "date": "2026-11-27",
+   "cat": "정책",
+   "org": "국무조정실",
+   "title": "[보도자료] 한성숙 국무총리 주재 제5차 범부처 주택 신속공급 점검회의",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791246"
+  },
+  {
+   "date": "2026-11-26",
+   "cat": "정책",
+   "org": "국무조정실",
+   "title": "[보도자료] 제23차 부동산 불법행위 대응협의회",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791058"
+  },
+  {
+   "date": "2026-11-26",
+   "cat": "정책",
+   "org": "국세청·재정경제부",
+   "title": "2026년 종합부동산세, 12월 15일까지 납부하세요",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791055"
+  },
+  {
+   "date": "2026-11-26",
+   "cat": "정책",
+   "org": "국토교통부",
+   "title": "'26년 전세사기 기획조사 실시 결과 전세사기 의심 88건 적발… 22명 수사의뢰",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791038"
+  },
+  {
+   "date": "2026-11-26",
+   "cat": "정책",
+   "org": "국토교통부",
+   "title": "내년 수도권 공공주택 5.6만호 입주자 모집…집 짓는 속도도 더 빠르게!",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790999"
+  },
   {
    "date": "2026-11-25",
    "cat": "행복청",
