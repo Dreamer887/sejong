@@ -1,14 +1,77 @@
 {
- "updated": "2026-11-30T08:53+09:00",
+ "updated": "2026-12-15T20:38+09:00",
  "source": "정책브리핑 보도자료 (korea.kr)",
  "note": "행복청=행정중심복합도시건설청 보도자료 전부, 세종=다른 부처의 세종 관련 자료, 정책=전국 부동산 제도·통계. 최근 60일. 예약 작업 「세종 보도자료 수집」이 하루 두 번 갱신",
  "items": [
+  {
+   "date": "2026-12-15",
+   "cat": "정책",
+   "org": "국토교통부",
+   "title": "「도시정비법 시행령」 개정안 입법예고",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793787"
+  },
+  {
+   "date": "2026-12-15",
+   "cat": "정책",
+   "org": "국토교통부",
+   "title": "'27년 표준지·표준주택 공시가격(안), 16일부터 열람",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793785"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "정책",
+   "org": "국무조정실",
+   "title": "[보도자료] 제5차 주택공급 정례브리핑, \"내 집 어디에 있나\"",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793196"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "정책",
+   "org": "국토교통부·금융위원회",
+   "title": "주택공급 통합지원센터 개소·민간정비현장 밀착지원으로 사업 전 주기 맞춤 지원",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793170"
+  },
+  {
+   "date": "2026-12-09",
+   "cat": "행복청",
+   "org": "행정중심복합도시건설청",
+   "title": "국민이 그리는 세종 국가상징구역, 국민자문단 '모두랑'이 국민제안서에 담았다",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792947"
+  },
+  {
+   "date": "2026-12-09",
+   "cat": "행복청",
+   "org": "행정중심복합도시건설청",
+   "title": "행복청, 중앙행정기관 이전 청사 건립 예산 확보... 2차 이전기반 마련",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792948"
+  },
+  {
+   "date": "2026-12-07",
+   "cat": "행복청",
+   "org": "행정중심복합도시건설청",
+   "title": "카자흐스탄 알라타우 신도시에 행복도시 건설 경험 공유",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792602"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "행복청",
+   "org": "행정중심복합도시건설청",
+   "title": "행복청, 2027년 예산 5,741억 원 확정, 올해보다 2배 가까이(97.7%) 늘어",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792380"
+  },
   {
    "date": "2026-11-30",
    "cat": "정책",
    "org": "국토교통부",
    "title": "'26년 10월 주택통계",
    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791325"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "행복청",
+   "org": "행정중심복합도시건설청",
+   "title": "행복청, 행정수도 광역교통기반 확충, 광역교통개선대책 4차 변경안 대광위 통과",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791502"
   },
   {
    "date": "2026-11-27",
@@ -226,69 +289,6 @@
    "org": "행정중심복합도시건설청",
    "title": "과장급 승진 및 전보",
    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156785619"
-  },
-  {
-   "date": "2026-10-15",
-   "cat": "정책",
-   "org": "금융위원회",
-   "title": "2026년 9월 가계대출 동향(잠정) 및 「가계부채 점검회의」 개최",
-   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156785312"
-  },
-  {
-   "date": "2026-10-14",
-   "cat": "세종",
-   "org": "재외동포청",
-   "title": "[보도설명자료] 재외동포청 세종 이전 발표는 국무회의에서 충분한 논의를 거쳐 이루어진 결과입니다.",
-   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156785082"
-  },
-  {
-   "date": "2026-10-14",
-   "cat": "정책",
-   "org": "국무조정실",
-   "title": "[보도자료] 제21차 부동산 불법행위 대응협의회",
-   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156785169"
-  },
-  {
-   "date": "2026-10-13",
-   "cat": "세종",
-   "org": "국토교통부·행정안전부",
-   "title": "세종 중심 국정운영 강화, 2차 중앙행정기관 이전 본격 추진",
-   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156784986"
-  },
-  {
-   "date": "2026-10-13",
-   "cat": "정책",
-   "org": "금융위원회",
-   "title": "부동산 프로젝트 금융(PF) 상황 점검회의 겸 주택공급 촉진을 위한 금융지원 대책 점검회의 개최",
-   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156784974"
-  },
-  {
-   "date": "2026-10-12",
-   "cat": "행복청",
-   "org": "행정중심복합도시건설청",
-   "title": "행복도시 건설 품질 높일 전문가 모으다! 행복청, 제11기 기술자문위원 공개 모집",
-   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156784800"
-  },
-  {
-   "date": "2026-10-07",
-   "cat": "행복청",
-   "org": "행정중심복합도시건설청",
-   "title": "행복청, 직원들이 직접 뛰는 '뉴미디어 소통'으로 국민 곁에 성큼",
-   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156784516"
-  },
-  {
-   "date": "2026-10-06",
-   "cat": "행복청",
-   "org": "행정중심복합도시건설청",
-   "title": "행복청 직원 자체 개발, 인공지능 기반 모바일 재난대응 시스템 시범운영",
-   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156784342"
-  },
-  {
-   "date": "2026-10-06",
-   "cat": "행복청",
-   "org": "행정중심복합도시건설청",
-   "title": "행복청 MZ공무원, 건설 안전·품질 개선에 앞장서",
-   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156784341"
   }
  ]
 }
